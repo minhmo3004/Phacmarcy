@@ -1,0 +1,54 @@
+.app-footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 60px;
+  background: #e5e7eb;
+  color: #4b5563;
+  z-index: 1000;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+
+  .footer-content {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+
+    .info {
+      margin: 0;
+      font-size: 11px;
+      line-height: 1.5;
+      color: #6b7280;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .app-footer {
+    height: auto;
+    min-height: 60px;
+    padding: 10px 0;
+
+    .footer-content {
+      padding: 0 15px;
+
+      .info {
+        font-size: 10px;
+      }
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .app-footer {
+    .footer-content {
+      .info {
+        font-size: 9px;
+      }
+    }
+  }
+}

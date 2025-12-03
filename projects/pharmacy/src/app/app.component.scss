@@ -1,0 +1,27 @@
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.app-body {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+  margin-top: 70px; // Header height
+  margin-bottom: 60px; // Footer height
+}
+
+.app-main {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background: linear-gradient(180deg, #f3e7ff 0%, #ffffff 100%);
+}
+
+@media (max-width: 480px) {
+  .app-body {
+    margin-top: 70px;
+  }
+}

@@ -1,0 +1,52 @@
+.app-sidebar {
+  width: 240px;
+  min-width: 240px;
+  background: #ffdff2;
+  padding: 20px 12px;
+  box-sizing: border-box;
+  overflow-y: auto;
+  z-index: 100;
+  flex-shrink: 0;
+}
+
+.app-sidebar h3 {
+  margin: 0 0 12px;
+  font-weight: 700;
+  font-size: 18px;
+  color: #1f2937;
+}
+
+.categories {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: block;
+}
+
+.categories li {
+  padding: 10px 8px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 14px;
+  color: #374151;
+}
+
+.categories li:hover {
+  background: rgba(0, 0, 0, 0.05);
+  transform: translateX(4px);
+}
+
+@media (max-width: 768px) {
+  .app-sidebar {
+    width: 200px;
+    min-width: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  .app-sidebar {
+    display: none;
+  }
+}

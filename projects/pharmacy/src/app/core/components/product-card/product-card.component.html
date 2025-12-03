@@ -1,0 +1,9 @@
+<div class="product-card">
+  <div class="product-image">
+    <img [src]="image" [alt]="title" loading="lazy">
+  </div>
+  <div class="product-info">
+    <h4 class="product-title">{{ title }}</h4>
+    <p class="product-price">{{ price | currency:'VND':'symbol-narrow':'1.0-0':'vi' }} đ</p>
+  </div>
+</div>

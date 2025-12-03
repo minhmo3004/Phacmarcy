@@ -1,0 +1,25 @@
+<section class="client-landing">
+  <div class="top-actions">
+    <button class="buy-btn" (click)="onBuyClick()">CẦN MUA THUỐC</button>
+  </div>
+
+  <h3>Danh mục nổi bật</h3>
+  <div class="category-grid">
+    <div class="category" *ngFor="let category of categories" (click)="onCategoryClick(category)">
+      <div class="icon" [ngClass]="'icon-' + category.iconClass"></div>
+      <div class="text">{{ category.title }}</div>
+      <div class="count">{{ category.count }} sản phẩm</div>
+    </div>
+  </div>
+
+  <h3>Bán chạy</h3>
+  <div class="product-grid">
+    <app-product-card 
+      *ngFor="let product of products" 
+      [title]="product.title" 
+      [price]="product.price" 
+      [image]="product.image"
+      (click)="onProductClick(product)">
+    </app-product-card>
+  </div>
+</section>
